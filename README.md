@@ -210,10 +210,33 @@ Set `smokeTest = False` and execute cells sequentially. The notebook implements 
 
 ## 📜 Citations & Academic Attribution
 
-If you use this benchmark suite, baseline implementations, or aggregated experimental results in your research, please cite the underlying datasets and this study:
+If you use this benchmark suite, baseline implementations, or aggregated experimental results in your research, please cite both the individual dataset sources and this repository:
+
+### Bibliographic Citations
+
+1. **Benchmark Suite & Empirical Study:**
+   - Mahir Shah. *"Multi-Seed Empirical Benchmark of Industrial Recommender Systems: Matrix Factorization, Two-Tower, and Two-Stage Architectures."* GitHub Repository (2026). [https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm](https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm).
+
+2. **DPIMF Dataset (IEEE DataPort):**
+   - Xun Ran. *"DPIMF Dataset."* IEEE DataPort (2025). DOI: [10.21227/k00v-rv49](https://doi.org/10.21227/k00v-rv49).
+
+3. **MovieLens 10M Benchmark (Dataset Origin):**
+   - F. Maxwell Harper and Joseph A. Konstan. *"The MovieLens Datasets: History and Context."* *ACM Transactions on Interactive Intelligent Systems (TiiS)* 5, no. 4 (2015): 1–19. DOI: [10.1145/2827872](https://doi.org/10.1145/2827872).
+
+4. **InstaPer Dataset (IEEE DataPort):**
+   - Jaideep Singh. *"InstaPer Dataset: Instagram Personality Prediction Using Hashtags."* IEEE DataPort (2025). DOI: [10.21227/78mj-mc84](https://doi.org/10.21227/78mj-mc84).
+
+5. **MicroLens Multimodal Video Dataset (IEEE DataPort):**
+   - Haofeng Dong. *"Data for DiMMRec: MicroLens Multimodal Sequential Recommendation."* IEEE DataPort (2026). DOI: [10.21227/rytx-vy31](https://doi.org/10.21227/rytx-vy31).
+
+6. **Instagram Network Graph (IEEE DataPort):**
+   - Feihu Che. *"Instagram Account-Connection Graph Dataset."* IEEE DataPort (2024). DOI: [10.21227/ttpk-ra24](https://doi.org/10.21227/ttpk-ra24).
+
+<details>
+<summary><b>Click to expand copyable BibTeX entries</b></summary>
 
 ```bibtex
-@misc{recsys_industrial_benchmark_2026,
+@misc{shah2026recsys_benchmark,
   title={Multi-Seed Empirical Benchmark of Industrial Recommender Systems: Matrix Factorization, Two-Tower, and Two-Stage Architectures},
   author={Shah, Mahir},
   year={2026},
@@ -221,13 +244,13 @@ If you use this benchmark suite, baseline implementations, or aggregated experim
   note={GitHub repository with 1,440 experimental runs and statistical significance analysis}
 }
 
-@dataset{dpimf_ieee_dataport,
+@dataset{ran2025dpimf,
   title={DPIMF Dataset},
-  author={IEEE DataPort},
-  year={2023},
+  author={Ran, Xun},
+  year={2025},
   publisher={IEEE DataPort},
   doi={10.21227/k00v-rv49},
-  url={https://ieee-dataport.org/documents/dpimf-dataset}
+  url={https://doi.org/10.21227/k00v-rv49}
 }
 
 @article{harper2015movielens,
@@ -242,33 +265,35 @@ If you use this benchmark suite, baseline implementations, or aggregated experim
   doi={10.1145/2827872}
 }
 
-@dataset{instaper_ieee_dataport,
+@dataset{singh2025instaper,
   title={InstaPer Dataset: Instagram Personality Prediction Using Hashtags},
-  author={IEEE DataPort},
-  year={2023},
+  author={Singh, Jaideep},
+  year={2025},
   publisher={IEEE DataPort},
   doi={10.21227/78mj-mc84},
-  url={https://ieee-dataport.org/documents/instaper-dataset-instagram-personality-prediction-using-hashtags}
+  url={https://doi.org/10.21227/78mj-mc84}
 }
 
-@dataset{microlens_ieee_dataport,
-  title={Data for Multimodal Recommendation: MicroLens},
-  author={IEEE DataPort},
-  year={2023},
+@dataset{dong2026microlens,
+  title={Data for DiMMRec: MicroLens Multimodal Recommendation},
+  author={Dong, Haofeng},
+  year={2026},
   publisher={IEEE DataPort},
   doi={10.21227/rytx-vy31},
-  url={https://ieee-dataport.org/documents/data-multimodal-recommendation}
+  url={https://doi.org/10.21227/rytx-vy31}
 }
 
-@dataset{instagram_graph_ieee_dataport,
+@dataset{che2024instagram_graph,
   title={Instagram Account-Connection Graph Dataset},
-  author={IEEE DataPort},
-  year={2023},
+  author={Che, Feihu},
+  year={2024},
   publisher={IEEE DataPort},
   doi={10.21227/ttpk-ra24},
-  url={https://ieee-dataport.org/documents/instagram}
+  url={https://doi.org/10.21227/ttpk-ra24}
 }
 ```
+
+</details>
 
 ---
 
