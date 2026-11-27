@@ -1,0 +1,9 @@
+dataset,metric,order (sampled),order (full),same order?,Kendall tau
+DPIMF,hitRate10,MF > Two-tower > Two-stage,MF > Two-stage > Two-tower,False,0.33333333333333337
+DPIMF,ndcg10,MF > Two-tower > Two-stage,MF > Two-tower > Two-stage,True,1.0
+InstaPer,hitRate10,Two-tower > MF > Two-stage,Two-tower > MF > Two-stage,True,1.0
+InstaPer,ndcg10,Two-tower > Two-stage > MF,Two-tower > Two-stage > MF,True,1.0
+Insta-Graph,hitRate10,MF > Two-tower > Two-stage,MF > Two-tower > Two-stage,True,1.0
+Insta-Graph,ndcg10,MF > Two-tower > Two-stage,MF > Two-tower > Two-stage,True,1.0
+MicroLens,hitRate10,MF > Two-stage > Two-tower,MF > Two-stage > Two-tower,True,1.0
+MicroLens,ndcg10,MF > Two-stage > Two-tower,MF > Two-stage > Two-tower,True,1.0

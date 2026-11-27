@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code workspace settings
+.vscode/*
+!.vscode/settings.json
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# WSL bind-mount mirror created by setupAndRun scripts
+recsysStudy/
+
+# Generated caches, smoke runs, and unzipped release package duplicate
+outputsSmoke/
+outputs/cache/
+outputs/releasePackage/

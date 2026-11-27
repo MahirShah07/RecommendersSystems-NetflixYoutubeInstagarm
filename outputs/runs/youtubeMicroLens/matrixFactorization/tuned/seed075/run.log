@@ -1,0 +1,14 @@
+run youtubeMicroLens/matrixFactorization/tuned/seed075
+dataset=youtubeMicroLens model=matrixFactorization variant=tuned seed=75 kind=final
+hyperparameters: {"dim": 32, "lr": 0.003, "l2": 0.0}
+data: {"users": 50000, "items": 19220, "interactions": 359708, "trainPositives": 309708, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.0003743059313215401, "meanPerUser": 7.19416, "coldTargetFraction": 0.011}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.63092 valLoss=0.57631 auc=0.60349 valAuc=0.69660 seconds=2.86
+train stage=matrixFactorization epoch=2 loss=0.50491 valLoss=0.47358 auc=0.77101 valAuc=0.71845 seconds=2.13
+train stage=matrixFactorization epoch=3 loss=0.36874 valLoss=0.43879 auc=0.88415 valAuc=0.73710 seconds=2.09
+train stage=matrixFactorization epoch=4 loss=0.26955 valLoss=0.44229 auc=0.95718 valAuc=0.73850 seconds=2.02
+train stage=matrixFactorization epoch=5 loss=0.19177 valLoss=0.45957 auc=0.98778 valAuc=0.73327 seconds=1.98
+training finished: epochsTotal=5 bestEpochLastStage=3 trainingSeconds=11.14
+evaluation sampled: hitRate1Sampled=0.01200 ndcg1Sampled=0.01200 hitRate5Sampled=0.04150 ndcg5Sampled=0.02640 hitRate10Sampled=0.06050 ndcg10Sampled=0.03262 hitRate20Sampled=0.08800 ndcg20Sampled=0.03941 hitRate50Sampled=0.15750 ndcg50Sampled=0.05303 hitRate100Sampled=0.25200 ndcg100Sampled=0.06821 mrrSampled=0.03186
+evaluation full: hitRate1Full=0.00100 ndcg1Full=0.00100 hitRate5Full=0.00600 ndcg5Full=0.00344 hitRate10Full=0.00950 ndcg10Full=0.00457 hitRate20Full=0.01300 ndcg20Full=0.00543 hitRate50Full=0.02750 ndcg50Full=0.00825 hitRate100Full=0.04250 ndcg100Full=0.01067 mrrFull=0.00447
+evaluationSeconds=0.46 nParams=2284260 timestampUtc=2026-11-26T18:18:14.864185+00:00

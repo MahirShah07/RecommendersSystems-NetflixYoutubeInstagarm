@@ -1,0 +1,12 @@
+run youtubeMicroLens/twoTower/tuned/seed086
+dataset=youtubeMicroLens model=twoTower variant=tuned seed=86 kind=final
+hyperparameters: {"dim": 64, "lr": 0.003, "hidden": 64, "tempInit": 10.0}
+data: {"users": 50000, "items": 19220, "interactions": 359708, "trainPositives": 309708, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.0003743059313215401, "meanPerUser": 7.19416, "coldTargetFraction": 0.011}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.45180 valLoss=0.42924 auc=0.71809 valAuc=0.75251 seconds=4.32
+train stage=twoTower epoch=2 loss=0.38434 valLoss=0.44210 auc=0.81882 valAuc=0.74824 seconds=3.18
+train stage=twoTower epoch=3 loss=0.29129 valLoss=0.49824 auc=0.90712 valAuc=0.73151 seconds=3.22
+training finished: epochsTotal=3 bestEpochLastStage=1 trainingSeconds=10.80
+evaluation sampled: hitRate1Sampled=0.00600 ndcg1Sampled=0.00600 hitRate5Sampled=0.02550 ndcg5Sampled=0.01604 hitRate10Sampled=0.04000 ndcg10Sampled=0.02074 hitRate20Sampled=0.07150 ndcg20Sampled=0.02851 hitRate50Sampled=0.14050 ndcg50Sampled=0.04190 hitRate100Sampled=0.22750 ndcg100Sampled=0.05592 mrrSampled=0.02278
+evaluation full: hitRate1Full=0.00000 ndcg1Full=0.00000 hitRate5Full=0.00100 ndcg5Full=0.00047 hitRate10Full=0.00200 ndcg10Full=0.00078 hitRate20Full=0.00500 ndcg20Full=0.00152 hitRate50Full=0.01600 ndcg50Full=0.00367 hitRate100Full=0.02600 ndcg100Full=0.00530 mrrFull=0.00162
+evaluationSeconds=0.63 nParams=4446722 timestampUtc=2026-11-26T19:56:56.536938+00:00

@@ -1,0 +1,33 @@
+# Requirements for Recommender Systems .ipynb
+#
+# Use Python 3.12 (64-bit). TensorFlow 2.21.0 publishes Windows wheels for
+# Python 3.10 to 3.13; 3.12 is the recommended middle of that range.
+# setup_and_run.bat creates a .venv with exactly this version and installs
+# everything below.
+#
+# Manual install instead:
+#   py -3.12 -m venv .venv
+#   .venv\Scripts\python -m pip install --upgrade pip
+#   .venv\Scripts\python -m pip install -r requirements.txt
+
+# --- Deep learning (pinned to the version used for the paper's Colab runs) ---
+# Native Windows runs TensorFlow on the CPU. GPU training needs WSL2 or Linux.
+tensorflow==2.21.0
+
+# --- Data handling (pip picks versions compatible with the TensorFlow above) ---
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+matplotlib
+
+# --- Notebook runtime ---
+# ipykernel lets VS Code or Jupyter run the notebook with this environment.
+# ipython provides IPython.display, which the notebook imports.
+ipykernel>=6.29
+ipython>=8.0
+# notebook is only needed for the "open in Jupyter in the browser" option.
+notebook>=7.0
+
+# --- Optional: prettier Top-3 recommendation tables ---
+jinja2>=3.1
+

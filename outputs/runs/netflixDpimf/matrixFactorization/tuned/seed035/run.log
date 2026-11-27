@@ -1,0 +1,17 @@
+run netflixDpimf/matrixFactorization/tuned/seed035
+dataset=netflixDpimf model=matrixFactorization variant=tuned seed=35 kind=final
+hyperparameters: {"dim": 128, "lr": 0.001, "l2": 1e-07}
+data: {"users": 20000, "items": 9401, "interactions": 1431603, "trainPositives": 1411603, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.007614099563876184, "meanPerUser": 71.58015, "coldTargetFraction": 0.0015}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.39257 valLoss=0.26667 auc=0.86196 valAuc=0.93165 seconds=10.15
+train stage=matrixFactorization epoch=2 loss=0.24114 valLoss=0.23156 auc=0.94697 valAuc=0.95239 seconds=8.73
+train stage=matrixFactorization epoch=3 loss=0.21346 valLoss=0.21814 auc=0.96145 valAuc=0.95956 seconds=8.87
+train stage=matrixFactorization epoch=4 loss=0.19689 valLoss=0.21152 auc=0.96904 valAuc=0.96312 seconds=8.84
+train stage=matrixFactorization epoch=5 loss=0.18396 valLoss=0.20806 auc=0.97448 valAuc=0.96522 seconds=8.62
+train stage=matrixFactorization epoch=6 loss=0.17196 valLoss=0.20661 auc=0.97914 valAuc=0.96648 seconds=8.68
+train stage=matrixFactorization epoch=7 loss=0.16034 valLoss=0.20695 auc=0.98331 valAuc=0.96710 seconds=8.78
+train stage=matrixFactorization epoch=8 loss=0.14923 valLoss=0.20889 auc=0.98694 valAuc=0.96718 seconds=8.80
+training finished: epochsTotal=8 bestEpochLastStage=6 trainingSeconds=71.56
+evaluation sampled: hitRate1Sampled=0.07900 ndcg1Sampled=0.07900 hitRate5Sampled=0.24850 ndcg5Sampled=0.16432 hitRate10Sampled=0.36200 ndcg10Sampled=0.20117 hitRate20Sampled=0.50850 ndcg20Sampled=0.23822 hitRate50Sampled=0.72900 ndcg50Sampled=0.28196 hitRate100Sampled=0.84950 ndcg100Sampled=0.30163 mrrSampled=0.17189
+evaluation full: hitRate1Full=0.01650 ndcg1Full=0.01650 hitRate5Full=0.04800 ndcg5Full=0.03219 hitRate10Full=0.08450 ndcg10Full=0.04380 hitRate20Full=0.14150 ndcg20Full=0.05821 hitRate50Full=0.26450 ndcg50Full=0.08239 hitRate100Full=0.38350 ndcg100Full=0.10170 mrrFull=0.04315
+evaluationSeconds=0.11 nParams=3792729 timestampUtc=2026-11-26T10:38:19.859851+00:00

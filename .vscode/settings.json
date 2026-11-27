@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "/root/.venvs/recommender-sys/bin/python",
+  "jupyter.defaultKernel": "recommender-sys-gpu",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${workspaceFolder}"
+}

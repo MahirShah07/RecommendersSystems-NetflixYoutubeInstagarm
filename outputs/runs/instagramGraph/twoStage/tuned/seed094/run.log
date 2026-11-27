@@ -1,0 +1,32 @@
+run instagramGraph/twoStage/tuned/seed094
+dataset=instagramGraph model=twoStage variant=tuned seed=94 kind=final
+hyperparameters: {"dim": 32, "cgLr": 0.01, "cgHidden": 128, "cgNorm": true, "rkLr": 0.001, "rkHidden": [256, 128, 64], "shortlist": 100}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 126886, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6816, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.022}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=candidateGeneration epoch=1 loss=0.60201 valLoss=0.51722 auc=0.50055 valAuc=0.50095 seconds=1.95
+train stage=candidateGeneration epoch=2 loss=0.50418 valLoss=0.50001 auc=0.50584 valAuc=0.50980 seconds=1.10
+train stage=candidateGeneration epoch=3 loss=0.49359 valLoss=0.49309 auc=0.53143 valAuc=0.53860 seconds=1.08
+train stage=candidateGeneration epoch=4 loss=0.47677 valLoss=0.47302 auc=0.60224 valAuc=0.62897 seconds=1.07
+train stage=candidateGeneration epoch=5 loss=0.43988 valLoss=0.43869 auc=0.69992 valAuc=0.71657 seconds=1.12
+train stage=candidateGeneration epoch=6 loss=0.38900 valLoss=0.40888 auc=0.78437 valAuc=0.77355 seconds=1.11
+train stage=candidateGeneration epoch=7 loss=0.33544 valLoss=0.38102 auc=0.84460 valAuc=0.81277 seconds=1.10
+train stage=candidateGeneration epoch=8 loss=0.28580 valLoss=0.35979 auc=0.88998 valAuc=0.84260 seconds=1.16
+train stage=candidateGeneration epoch=9 loss=0.24282 valLoss=0.34171 auc=0.92324 valAuc=0.86143 seconds=1.10
+train stage=candidateGeneration epoch=10 loss=0.20967 valLoss=0.32873 auc=0.94334 valAuc=0.87344 seconds=1.06
+train stage=candidateGeneration epoch=11 loss=0.18367 valLoss=0.32196 auc=0.95632 valAuc=0.88086 seconds=1.06
+train stage=candidateGeneration epoch=12 loss=0.16263 valLoss=0.31989 auc=0.96557 valAuc=0.88509 seconds=1.07
+train stage=candidateGeneration epoch=13 loss=0.14555 valLoss=0.32106 auc=0.97187 valAuc=0.88824 seconds=1.09
+train stage=candidateGeneration epoch=14 loss=0.13167 valLoss=0.32327 auc=0.97596 valAuc=0.88981 seconds=1.07
+train stage=deepRanking epoch=1 loss=0.46397 valLoss=0.42564 auc=0.69700 valAuc=0.77175 seconds=1.87
+train stage=deepRanking epoch=2 loss=0.40499 valLoss=0.41493 auc=0.79555 valAuc=0.78654 seconds=1.12
+train stage=deepRanking epoch=3 loss=0.36950 valLoss=0.39348 auc=0.83923 valAuc=0.82036 seconds=1.08
+train stage=deepRanking epoch=4 loss=0.32702 valLoss=0.37439 auc=0.88170 valAuc=0.84648 seconds=1.09
+train stage=deepRanking epoch=5 loss=0.29127 valLoss=0.36392 auc=0.90980 valAuc=0.86415 seconds=1.08
+train stage=deepRanking epoch=6 loss=0.26244 valLoss=0.36142 auc=0.92848 valAuc=0.87427 seconds=1.13
+train stage=deepRanking epoch=7 loss=0.23250 valLoss=0.37335 auc=0.94468 valAuc=0.87919 seconds=1.07
+train stage=deepRanking epoch=8 loss=0.19897 valLoss=0.38857 auc=0.95949 valAuc=0.88043 seconds=1.06
+training finished: epochsTotal=22 bestEpochLastStage=6 trainingSeconds=25.79
+evaluation sampled: hitRate1Sampled=0.02850 ndcg1Sampled=0.02850 hitRate5Sampled=0.10300 ndcg5Sampled=0.06560 hitRate10Sampled=0.17850 ndcg10Sampled=0.08982 hitRate20Sampled=0.27950 ndcg20Sampled=0.11522 hitRate50Sampled=0.46500 ndcg50Sampled=0.15215 hitRate100Sampled=0.56650 ndcg100Sampled=0.16886 mrrSampled=0.07814
+evaluation full: hitRate1Full=0.00800 ndcg1Full=0.00800 hitRate5Full=0.02850 ndcg5Full=0.01762 hitRate10Full=0.05500 ndcg10Full=0.02607 hitRate20Full=0.08700 ndcg20Full=0.03406 hitRate50Full=0.15050 ndcg50Full=0.04678 hitRate100Full=0.21000 ndcg100Full=0.05659 mrrFull=0.02277
+two-stage parts: candidateRecallSampled=0.56650 candidateRecallFull=0.21000 stage1OnlyHitRate10Sampled=0.19400 stage1OnlyHitRate10Full=0.03800 stage1OnlyNdcg10Sampled=0.10341 stage1OnlyNdcg10Full=0.01818 rankerOnlyHitRate10Sampled=0.11950 rankerOnlyNdcg10Sampled=0.05853
+evaluationSeconds=1.16 nParams=1151747 timestampUtc=2026-11-26T22:32:43.360482+00:00

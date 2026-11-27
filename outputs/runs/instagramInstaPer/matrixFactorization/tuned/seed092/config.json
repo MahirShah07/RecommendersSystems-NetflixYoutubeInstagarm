@@ -1,0 +1,36 @@
+{
+ "hyperparameters": {
+  "dim": 32,
+  "lr": 0.0003,
+  "l2": 0.0
+ },
+ "settings": {
+  "maxEpochs": 15,
+  "batchSize": 4096,
+  "trainNegatives": 4,
+  "valSplit": 0.1,
+  "useEarlyStopping": true,
+  "earlyStopPatience": 2,
+  "evalUsers": 2000,
+  "evalNegatives": 999,
+  "evalSeed": 42,
+  "evalKs": [
+   1,
+   5,
+   10,
+   20,
+   50,
+   100
+  ],
+  "sampleSeed": 7,
+  "minUserInteractions": 3,
+  "deterministicOps": true,
+  "seedMeaning": "the run seed fixes weight initialisation, the random negative examples and the data order; the train/test split, the test users and their sampled candidates are fixed separately"
+ },
+ "software": {
+  "python": "3.12.16",
+  "tensorflow": "2.21.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1"
+ }
+}

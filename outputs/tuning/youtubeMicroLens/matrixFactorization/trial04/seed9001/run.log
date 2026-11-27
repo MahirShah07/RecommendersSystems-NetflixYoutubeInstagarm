@@ -1,0 +1,18 @@
+run tuning/youtubeMicroLens/matrixFactorization/trial04/seed9001
+dataset=youtubeMicroLens model=matrixFactorization variant=tuning seed=9001 kind=tuning
+hyperparameters: {"dim": 128, "lr": 0.001, "l2": 1e-07}
+data: {"users": 50000, "items": 19220, "interactions": 359708, "trainPositives": 259708, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.0003743059313215401, "meanPerUser": 7.19416, "coldTargetFraction": 0.016}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.67388 valLoss=0.65393 auc=0.57658 valAuc=0.63962 seconds=3.23
+train stage=matrixFactorization epoch=2 loss=0.62581 valLoss=0.61927 auc=0.78176 valAuc=0.67635 seconds=2.25
+train stage=matrixFactorization epoch=3 loss=0.56928 valLoss=0.58178 auc=0.89633 valAuc=0.69049 seconds=2.15
+train stage=matrixFactorization epoch=4 loss=0.48683 valLoss=0.53493 auc=0.95052 valAuc=0.70003 seconds=2.06
+train stage=matrixFactorization epoch=5 loss=0.39081 valLoss=0.49758 auc=0.97455 valAuc=0.71167 seconds=2.04
+train stage=matrixFactorization epoch=6 loss=0.31059 valLoss=0.48025 auc=0.98992 valAuc=0.72181 seconds=2.01
+train stage=matrixFactorization epoch=7 loss=0.24997 valLoss=0.47521 auc=0.99728 valAuc=0.72811 seconds=2.02
+train stage=matrixFactorization epoch=8 loss=0.20393 valLoss=0.47617 auc=0.99947 valAuc=0.73126 seconds=2.04
+train stage=matrixFactorization epoch=9 loss=0.16948 valLoss=0.48009 auc=0.99991 valAuc=0.73258 seconds=2.04
+training finished: epochsTotal=9 bestEpochLastStage=7 trainingSeconds=20.01
+evaluation sampled: hitRate1Sampled=0.01300 ndcg1Sampled=0.01300 hitRate5Sampled=0.03900 ndcg5Sampled=0.02625 hitRate10Sampled=0.06300 ndcg10Sampled=0.03407 hitRate20Sampled=0.09100 ndcg20Sampled=0.04112 hitRate50Sampled=0.16850 ndcg50Sampled=0.05651 hitRate100Sampled=0.27450 ndcg100Sampled=0.07353 mrrSampled=0.03372
+evaluation full: hitRate1Full=0.00100 ndcg1Full=0.00100 hitRate5Full=0.00550 ndcg5Full=0.00320 hitRate10Full=0.00950 ndcg10Full=0.00452 hitRate20Full=0.01250 ndcg20Full=0.00526 hitRate50Full=0.02550 ndcg50Full=0.00783 hitRate100Full=0.04450 ndcg100Full=0.01092 mrrFull=0.00447
+evaluationSeconds=0.28 nParams=8929380 timestampUtc=2026-11-25T14:59:09.264692+00:00

@@ -1,0 +1,24 @@
+run instagramGraph/twoTower/default/seed014
+dataset=instagramGraph model=twoTower variant=default seed=14 kind=final
+hyperparameters: {"dim": 64, "lr": 0.001, "hidden": 128, "tempInit": 10.0}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 126886, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6816, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.022}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.46582 valLoss=0.42592 auc=0.70437 valAuc=0.76624 seconds=2.62
+train stage=twoTower epoch=2 loss=0.38229 valLoss=0.40692 auc=0.82630 valAuc=0.79474 seconds=1.37
+train stage=twoTower epoch=3 loss=0.27689 valLoss=0.36309 auc=0.92337 valAuc=0.84634 seconds=1.40
+train stage=twoTower epoch=4 loss=0.19724 valLoss=0.33270 auc=0.97060 valAuc=0.87244 seconds=1.36
+train stage=twoTower epoch=5 loss=0.15710 valLoss=0.31479 auc=0.98600 valAuc=0.88643 seconds=1.25
+train stage=twoTower epoch=6 loss=0.13433 valLoss=0.30363 auc=0.99202 valAuc=0.89462 seconds=1.23
+train stage=twoTower epoch=7 loss=0.11934 valLoss=0.29579 auc=0.99489 valAuc=0.90033 seconds=1.36
+train stage=twoTower epoch=8 loss=0.10836 valLoss=0.29025 auc=0.99648 valAuc=0.90420 seconds=1.28
+train stage=twoTower epoch=9 loss=0.09976 valLoss=0.28611 auc=0.99747 valAuc=0.90704 seconds=1.28
+train stage=twoTower epoch=10 loss=0.09271 valLoss=0.28319 auc=0.99812 valAuc=0.90950 seconds=1.22
+train stage=twoTower epoch=11 loss=0.08677 valLoss=0.28201 auc=0.99856 valAuc=0.91150 seconds=1.19
+train stage=twoTower epoch=12 loss=0.08179 valLoss=0.28156 auc=0.99888 valAuc=0.91236 seconds=1.24
+train stage=twoTower epoch=13 loss=0.07767 valLoss=0.27943 auc=0.99909 valAuc=0.91224 seconds=1.24
+train stage=twoTower epoch=14 loss=0.07469 valLoss=0.28812 auc=0.99921 valAuc=0.91105 seconds=1.24
+train stage=twoTower epoch=15 loss=0.07260 valLoss=0.27720 auc=0.99926 valAuc=0.91388 seconds=1.26
+training finished: epochsTotal=15 bestEpochLastStage=15 trainingSeconds=20.68
+evaluation sampled: hitRate1Sampled=0.05350 ndcg1Sampled=0.05350 hitRate5Sampled=0.17600 ndcg5Sampled=0.11598 hitRate10Sampled=0.27100 ndcg10Sampled=0.14635 hitRate20Sampled=0.38150 ndcg20Sampled=0.17409 hitRate50Sampled=0.53850 ndcg50Sampled=0.20541 hitRate100Sampled=0.63700 ndcg100Sampled=0.22141 mrrSampled=0.12400
+evaluation full: hitRate1Full=0.01050 ndcg1Full=0.01050 hitRate5Full=0.03900 ndcg5Full=0.02471 hitRate10Full=0.06550 ndcg10Full=0.03322 hitRate20Full=0.10750 ndcg20Full=0.04376 hitRate50Full=0.19600 ndcg50Full=0.06118 hitRate100Full=0.28350 ndcg100Full=0.07535 mrrFull=0.03200
+evaluationSeconds=0.30 nParams=1110402 timestampUtc=2026-11-25T21:24:30.565110+00:00

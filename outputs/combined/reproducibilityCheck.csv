@@ -1,0 +1,4 @@
+dataset,model,metricsCompared,largestDifference,identical
+instagramInstaPer,matrixFactorization,26,0.0,True
+instagramInstaPer,twoTower,26,0.0,True
+instagramInstaPer,twoStage,34,0.0,True

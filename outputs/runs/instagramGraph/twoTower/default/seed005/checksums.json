@@ -1,0 +1,9 @@
+{
+  "metrics.json": "dc4f133526ed97385639cc347117e3967d1dfe8314dbfacfe6abc5e0798ff11d",
+  "config.json": "e4c309ad977bd5dbf6e9a45daeb43fa7d099b6988b89792eb42f1db9609759ff",
+  "epochs.csv": "4c92f7acef3f81852f99292e64fec8c6e1a3eb17a6e54caf4d3af38aeb050ac2",
+  "ranks.npz": "4bf5e58da187471333124db33c5231e6d193eb6d3de851173a7ad98c3d401d09",
+  "run.log": "dbba5ee40f19331d0021fe25dae737221bbb59e100ba63a353b953ab02d0c6c1",
+  "README.md": "3410d75f645522ec2701a7fb8f445e757714abae627bcc123ffc4d47df6aed0b",
+  "flowchart.png": "0cfe0028ef7038c14966aa1ef9ceaa4f5d30175c9f71b62d52f6bcb634098f83"
+}

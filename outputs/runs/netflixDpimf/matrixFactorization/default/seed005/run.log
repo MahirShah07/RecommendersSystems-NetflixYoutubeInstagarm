@@ -1,0 +1,20 @@
+run netflixDpimf/matrixFactorization/default/seed005
+dataset=netflixDpimf model=matrixFactorization variant=default seed=5 kind=final
+hyperparameters: {"dim": 64, "lr": 0.001, "l2": 0.0}
+data: {"users": 20000, "items": 9401, "interactions": 1431603, "trainPositives": 1411603, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.007614099563876184, "meanPerUser": 71.58015, "coldTargetFraction": 0.0015}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.39854 valLoss=0.26387 auc=0.85719 valAuc=0.92837 seconds=10.93
+train stage=matrixFactorization epoch=2 loss=0.24148 valLoss=0.22807 auc=0.94074 valAuc=0.94764 seconds=9.17
+train stage=matrixFactorization epoch=3 loss=0.21128 valLoss=0.21089 auc=0.95573 valAuc=0.95568 seconds=9.11
+train stage=matrixFactorization epoch=4 loss=0.19310 valLoss=0.20064 auc=0.96357 valAuc=0.96009 seconds=8.92
+train stage=matrixFactorization epoch=5 loss=0.17948 valLoss=0.19403 auc=0.96886 valAuc=0.96274 seconds=9.14
+train stage=matrixFactorization epoch=6 loss=0.16804 valLoss=0.18964 auc=0.97297 valAuc=0.96449 seconds=9.02
+train stage=matrixFactorization epoch=7 loss=0.15755 valLoss=0.18674 auc=0.97649 valAuc=0.96561 seconds=9.13
+train stage=matrixFactorization epoch=8 loss=0.14756 valLoss=0.18510 auc=0.97965 valAuc=0.96629 seconds=8.97
+train stage=matrixFactorization epoch=9 loss=0.13805 valLoss=0.18466 auc=0.98245 valAuc=0.96659 seconds=9.17
+train stage=matrixFactorization epoch=10 loss=0.12913 valLoss=0.18533 auc=0.98488 valAuc=0.96654 seconds=9.12
+train stage=matrixFactorization epoch=11 loss=0.12091 valLoss=0.18699 auc=0.98696 valAuc=0.96626 seconds=9.15
+training finished: epochsTotal=11 bestEpochLastStage=9 trainingSeconds=101.98
+evaluation sampled: hitRate1Sampled=0.08200 ndcg1Sampled=0.08200 hitRate5Sampled=0.23850 ndcg5Sampled=0.16100 hitRate10Sampled=0.36150 ndcg10Sampled=0.20071 hitRate20Sampled=0.51650 ndcg20Sampled=0.23981 hitRate50Sampled=0.71950 ndcg50Sampled=0.28049 hitRate100Sampled=0.84350 ndcg100Sampled=0.30076 mrrSampled=0.17211
+evaluation full: hitRate1Full=0.01600 ndcg1Full=0.01600 hitRate5Full=0.05500 ndcg5Full=0.03599 hitRate10Full=0.08950 ndcg10Full=0.04705 hitRate20Full=0.14200 ndcg20Full=0.06012 hitRate50Full=0.24750 ndcg50Full=0.08111 hitRate100Full=0.37450 ndcg100Full=0.10171 mrrFull=0.04502
+evaluationSeconds=0.16 nParams=1911065 timestampUtc=2026-11-25T16:24:30.482321+00:00

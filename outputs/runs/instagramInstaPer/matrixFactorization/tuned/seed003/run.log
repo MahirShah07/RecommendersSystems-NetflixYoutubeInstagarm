@@ -1,0 +1,24 @@
+run instagramInstaPer/matrixFactorization/tuned/seed003
+dataset=instagramInstaPer model=matrixFactorization variant=tuned seed=3 kind=final
+hyperparameters: {"dim": 32, "lr": 0.0003, "l2": 0.0}
+data: {"users": 124, "items": 518, "interactions": 518, "trainPositives": 394, "evalUsers": 124, "sampledCandidates": 506, "reverseLinksRemoved": 0, "density": 0.008064516129032258, "meanPerUser": 4.17741935483871, "coldTargetFraction": 1.0}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.69302 valLoss=0.69254 auc=0.49282 valAuc=0.48210 seconds=1.42
+train stage=matrixFactorization epoch=2 loss=0.69255 valLoss=0.69226 auc=0.49668 valAuc=0.48360 seconds=0.09
+train stage=matrixFactorization epoch=3 loss=0.69208 valLoss=0.69199 auc=0.49751 valAuc=0.48598 seconds=0.11
+train stage=matrixFactorization epoch=4 loss=0.69160 valLoss=0.69171 auc=0.50186 valAuc=0.48228 seconds=0.11
+train stage=matrixFactorization epoch=5 loss=0.69113 valLoss=0.69143 auc=0.50719 valAuc=0.47257 seconds=0.11
+train stage=matrixFactorization epoch=6 loss=0.69065 valLoss=0.69116 auc=0.51174 valAuc=0.47751 seconds=0.11
+train stage=matrixFactorization epoch=7 loss=0.69017 valLoss=0.69088 auc=0.51647 valAuc=0.48333 seconds=0.11
+train stage=matrixFactorization epoch=8 loss=0.68970 valLoss=0.69060 auc=0.51867 valAuc=0.47407 seconds=0.10
+train stage=matrixFactorization epoch=9 loss=0.68922 valLoss=0.69033 auc=0.52319 valAuc=0.46543 seconds=0.11
+train stage=matrixFactorization epoch=10 loss=0.68875 valLoss=0.69005 auc=0.52434 valAuc=0.47046 seconds=0.11
+train stage=matrixFactorization epoch=11 loss=0.68827 valLoss=0.68978 auc=0.53119 valAuc=0.45203 seconds=0.11
+train stage=matrixFactorization epoch=12 loss=0.68779 valLoss=0.68951 auc=0.53701 valAuc=0.44965 seconds=0.11
+train stage=matrixFactorization epoch=13 loss=0.68732 valLoss=0.68923 auc=0.54130 valAuc=0.45459 seconds=0.11
+train stage=matrixFactorization epoch=14 loss=0.68684 valLoss=0.68896 auc=0.54705 valAuc=0.45238 seconds=0.10
+train stage=matrixFactorization epoch=15 loss=0.68636 valLoss=0.68869 auc=0.54893 valAuc=0.44903 seconds=0.11
+training finished: epochsTotal=15 bestEpochLastStage=15 trainingSeconds=3.03
+evaluation sampled: hitRate1Sampled=0.00000 ndcg1Sampled=0.00000 hitRate5Sampled=0.02419 ndcg5Sampled=0.01133 hitRate10Sampled=0.02419 ndcg10Sampled=0.01133 hitRate20Sampled=0.03226 ndcg20Sampled=0.01319 hitRate50Sampled=0.08871 ndcg50Sampled=0.02439 hitRate100Sampled=0.25000 ndcg100Sampled=0.05041 mrrSampled=0.01452
+evaluation full: hitRate1Full=0.00000 ndcg1Full=0.00000 hitRate5Full=0.02419 ndcg5Full=0.01133 hitRate10Full=0.02419 ndcg10Full=0.01133 hitRate20Full=0.03226 ndcg20Full=0.01319 hitRate50Full=0.08065 ndcg50Full=0.02294 hitRate100Full=0.25000 ndcg100Full=0.05030 mrrFull=0.01442
+evaluationSeconds=0.00 nParams=21186 timestampUtc=2026-11-25T15:57:37.688990+00:00

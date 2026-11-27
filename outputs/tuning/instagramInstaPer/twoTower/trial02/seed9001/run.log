@@ -1,0 +1,15 @@
+run tuning/instagramInstaPer/twoTower/trial02/seed9001
+dataset=instagramInstaPer model=twoTower variant=tuning seed=9001 kind=tuning
+hyperparameters: {"dim": 32, "lr": 0.0003, "hidden": 128, "tempInit": 10.0}
+data: {"users": 124, "items": 518, "interactions": 518, "trainPositives": 270, "evalUsers": 124, "sampledCandidates": 506, "reverseLinksRemoved": 0, "density": 0.008064516129032258, "meanPerUser": 4.17741935483871, "coldTargetFraction": 1.0}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.85501 valLoss=0.79530 auc=0.51305 valAuc=0.42284 seconds=1.49
+train stage=twoTower epoch=2 loss=0.67411 valLoss=0.69963 auc=0.54217 valAuc=0.42387 seconds=0.10
+train stage=twoTower epoch=3 loss=0.56834 valLoss=0.65633 auc=0.57409 valAuc=0.42027 seconds=0.10
+train stage=twoTower epoch=4 loss=0.51965 valLoss=0.64571 auc=0.60822 valAuc=0.41444 seconds=0.11
+train stage=twoTower epoch=5 loss=0.50323 valLoss=0.64935 auc=0.64507 valAuc=0.40586 seconds=0.11
+train stage=twoTower epoch=6 loss=0.49772 valLoss=0.65612 auc=0.68107 valAuc=0.40243 seconds=0.11
+training finished: epochsTotal=6 bestEpochLastStage=4 trainingSeconds=2.14
+evaluation sampled: hitRate1Sampled=0.00000 ndcg1Sampled=0.00000 hitRate5Sampled=0.00000 ndcg5Sampled=0.00000 hitRate10Sampled=0.00000 ndcg10Sampled=0.00000 hitRate20Sampled=0.03226 ndcg20Sampled=0.00786 hitRate50Sampled=0.09677 ndcg50Sampled=0.02027 hitRate100Sampled=0.24194 ndcg100Sampled=0.04346 mrrSampled=0.00864
+evaluation full: hitRate1Full=0.00000 ndcg1Full=0.00000 hitRate5Full=0.00000 ndcg5Full=0.00000 hitRate10Full=0.00000 ndcg10Full=0.00000 hitRate20Full=0.02419 ndcg20Full=0.00602 hitRate50Full=0.08871 ndcg50Full=0.01877 hitRate100Full=0.24194 ndcg100Full=0.04331 mrrFull=0.00852
+evaluationSeconds=0.22 nParams=45506 timestampUtc=2026-11-25T14:39:07.269516+00:00

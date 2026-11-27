@@ -1,0 +1,14 @@
+run netflixDpimf/twoTower/tuned/seed083
+dataset=netflixDpimf model=twoTower variant=tuned seed=83 kind=final
+hyperparameters: {"dim": 128, "lr": 0.001, "hidden": 256, "tempInit": 10.0}
+data: {"users": 20000, "items": 9401, "interactions": 1431603, "trainPositives": 1411603, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.007614099563876184, "meanPerUser": 71.58015, "coldTargetFraction": 0.0015}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.25705 valLoss=0.22093 auc=0.93130 valAuc=0.95122 seconds=15.29
+train stage=twoTower epoch=2 loss=0.20187 valLoss=0.19969 auc=0.95958 valAuc=0.96098 seconds=14.27
+train stage=twoTower epoch=3 loss=0.17762 valLoss=0.19550 auc=0.96926 valAuc=0.96273 seconds=14.63
+train stage=twoTower epoch=4 loss=0.16046 valLoss=0.19706 auc=0.97521 valAuc=0.96250 seconds=14.81
+train stage=twoTower epoch=5 loss=0.14750 valLoss=0.20106 auc=0.97923 valAuc=0.96157 seconds=14.28
+training finished: epochsTotal=5 bestEpochLastStage=3 trainingSeconds=73.38
+evaluation sampled: hitRate1Sampled=0.06150 ndcg1Sampled=0.06150 hitRate5Sampled=0.22400 ndcg5Sampled=0.14293 hitRate10Sampled=0.35250 ndcg10Sampled=0.18428 hitRate20Sampled=0.49300 ndcg20Sampled=0.21972 hitRate50Sampled=0.69900 ndcg50Sampled=0.26082 hitRate100Sampled=0.84350 ndcg100Sampled=0.28430 mrrSampled=0.15276
+evaluation full: hitRate1Full=0.01350 ndcg1Full=0.01350 hitRate5Full=0.04300 ndcg5Full=0.02860 hitRate10Full=0.07400 ndcg10Full=0.03838 hitRate20Full=0.12100 ndcg20Full=0.05024 hitRate50Full=0.24400 ndcg50Full=0.07441 hitRate100Full=0.36800 ndcg100Full=0.09439 mrrFull=0.03849
+evaluationSeconds=0.24 nParams=3862274 timestampUtc=2026-11-26T19:23:08.899393+00:00

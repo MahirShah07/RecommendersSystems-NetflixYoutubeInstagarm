@@ -1,0 +1,104 @@
+{
+ "netflixDpimf": {
+  "matrixFactorization": {
+   "dim": 128,
+   "lr": 0.001,
+   "l2": 1e-07
+  },
+  "twoTower": {
+   "dim": 128,
+   "lr": 0.001,
+   "hidden": 256,
+   "tempInit": 10.0
+  },
+  "twoStage": {
+   "dim": 128,
+   "cgLr": 0.001,
+   "cgHidden": 128,
+   "cgNorm": true,
+   "rkLr": 0.0003,
+   "rkHidden": [
+    128,
+    64
+   ],
+   "shortlist": 100
+  }
+ },
+ "instagramInstaPer": {
+  "matrixFactorization": {
+   "dim": 32,
+   "lr": 0.0003,
+   "l2": 0.0
+  },
+  "twoTower": {
+   "dim": 64,
+   "lr": 0.001,
+   "hidden": 128,
+   "tempInit": 10.0
+  },
+  "twoStage": {
+   "dim": 64,
+   "cgLr": 0.003,
+   "cgHidden": 128,
+   "cgNorm": true,
+   "rkLr": 0.0003,
+   "rkHidden": [
+    256,
+    128,
+    64
+   ],
+   "shortlist": 200
+  }
+ },
+ "instagramGraph": {
+  "matrixFactorization": {
+   "dim": 128,
+   "lr": 0.001,
+   "l2": 1e-07
+  },
+  "twoTower": {
+   "dim": 128,
+   "lr": 0.001,
+   "hidden": 256,
+   "tempInit": 10.0
+  },
+  "twoStage": {
+   "dim": 32,
+   "cgLr": 0.01,
+   "cgHidden": 128,
+   "cgNorm": true,
+   "rkLr": 0.001,
+   "rkHidden": [
+    256,
+    128,
+    64
+   ],
+   "shortlist": 100
+  }
+ },
+ "youtubeMicroLens": {
+  "matrixFactorization": {
+   "dim": 32,
+   "lr": 0.003,
+   "l2": 0.0
+  },
+  "twoTower": {
+   "dim": 64,
+   "lr": 0.003,
+   "hidden": 64,
+   "tempInit": 10.0
+  },
+  "twoStage": {
+   "dim": 128,
+   "cgLr": 0.003,
+   "cgHidden": 128,
+   "cgNorm": true,
+   "rkLr": 0.001,
+   "rkHidden": [
+    128,
+    64
+   ],
+   "shortlist": 100
+  }
+ }
+}

@@ -1,0 +1,93 @@
+# Run `instagramInstaPer/twoTower/tuned/seed072`
+
+**Instagram posts (InstaPer) · Two-tower (Instagram-style) · tuned settings · seed 72**
+
+## Flowchart of this run and its results
+
+![Flowchart of this run](flowchart.png)
+
+## 1 · Result at a glance
+
+On the **full catalogue** this run puts the true item in the top 10 for **1.6%** of test users (popularity baseline: 0.0%). Against **sampled candidates** the figure is **1.6%** (popularity: 0.0%). The two protocols answer different questions and must not be compared with each other.
+
+| Metric | Sampled (this run) | Full catalogue (this run) | Popularity (sampled / full) | Random expected (sampled / full) |
+|---|---|---|---|---|
+| HitRate@1 | 0.000 | 0.000 | 0.000 / 0.000 | 0.002 / 0.002 |
+| HitRate@10 | 0.016 | 0.016 | 0.000 / 0.000 | 0.020 / 0.019 |
+| HitRate@100 | 0.185 | 0.177 | 0.000 / 0.000 | 0.198 / 0.194 |
+| NDCG@10 | 0.005 | 0.005 | 0.000 / 0.000 | 0.009 / 0.009 |
+| MRR | 0.009 | 0.009 | 0.002 / 0.002 | 0.013 / 0.013 |
+
+## 2 · What was run
+
+- **Data:** 124 users, 518 items, 518 interactions; 394 training positives; 124 test users; 100.0% of test items are unseen in training.
+- **Seed:** `72` (fixes weight initialisation, negative sampling and data order; the split and the test users are fixed separately).
+- **Hyperparameters:** dim = 64, lr = 0.001, hidden = 128, tempInit = 10.0
+- **Training:** up to 15 epochs, batch 4,096, 4 negatives per positive, early stopping patience 2; ran 3 epochs in 1.2 s; 74,242 parameters.
+- **Evaluation time:** 0.12 s for 124 users under both protocols.
+
+## 3 · Figures of this run
+
+### Training and validation loss
+
+![Training and validation loss](figures/lossCurves.png)
+
+*How to read it:* Both curves should fall at first. When the validation curve turns upward the model has started to over-fit; the dotted line marks the best epoch, whose weights are kept.
+
+### Training and validation AUC
+
+![Training and validation AUC](figures/aucCurves.png)
+
+*How to read it:* AUC measures how well the model separates real interactions from sampled negatives (0.5 = coin flip, 1 = perfect). A growing gap between the two curves means over-fitting.
+
+### Seconds per epoch
+
+![Seconds per epoch](figures/epochTime.png)
+
+*How to read it:* Shows where the training time went. The first epoch of every network is slower because TensorFlow compiles the model.
+
+### HitRate@K under both protocols
+
+![HitRate@K under both protocols](figures/hitRateAtK.png)
+
+*How to read it:* Share of test users whose true item is inside the top K of the list. The dashed line is what recommending popular items achieves; the dotted line is pure luck.
+
+### NDCG@K under both protocols
+
+![NDCG@K under both protocols](figures/ndcgAtK.png)
+
+*How to read it:* Like HitRate@K but a higher place in the list earns more credit.
+
+### Where the true item lands
+
+![Where the true item lands](figures/rankCdf.png)
+
+*How to read it:* For each place on the horizontal axis, the share of users whose true item is at or above it. Further left and higher is better; the dotted line is random ranking.
+
+### Histogram of the true item's place
+
+![Histogram of the true item's place](figures/rankHistogram.png)
+
+*How to read it:* The same information as a histogram. A pile-up at the right means the true item is usually ranked very low.
+
+### Metrics against the baselines
+
+![Metrics against the baselines](figures/metricsVsBaselines.png)
+
+*How to read it:* HitRate@10, NDCG@10 and MRR of this run next to popularity and random ranking, for both protocols.
+
+## 4 · Files in this folder
+
+| File | Content |
+|---|---|
+| `flowchart.png` | The flowchart above |
+| `metrics.json` | Every number of this run (both protocols, all cut-offs, cost) |
+| `config.json` | Hyperparameters, training and evaluation settings, software versions |
+| `epochs.csv` | Loss, AUC and seconds of every epoch |
+| `ranks.npz` | The place of the true item for every test user (arrays `sampled`, `full`, and two-stage extras) |
+| `run.log` | Plain-text log of the run |
+| `figures/` | The figures shown above |
+
+## 5 · Reproduce this run
+
+Same seed, same settings, same data: run `executeRun("instagramInstaPer", "twoTower", <hyperparameters from config.json>, 72)` in the notebook. With `deterministicOps = True` and the same software and GPU type the numbers repeat exactly; otherwise they agree to within GPU rounding.

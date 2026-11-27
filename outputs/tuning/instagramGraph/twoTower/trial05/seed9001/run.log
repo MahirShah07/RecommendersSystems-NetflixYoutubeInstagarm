@@ -1,0 +1,17 @@
+run tuning/instagramGraph/twoTower/trial05/seed9001
+dataset=instagramGraph model=twoTower variant=tuning seed=9001 kind=tuning
+hyperparameters: {"dim": 64, "lr": 0.003, "hidden": 64, "tempInit": 10.0}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 119706, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6371, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.0305}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.45056 valLoss=0.41599 auc=0.72996 valAuc=0.78185 seconds=2.48
+train stage=twoTower epoch=2 loss=0.36121 valLoss=0.36932 auc=0.84769 valAuc=0.83802 seconds=1.31
+train stage=twoTower epoch=3 loss=0.25557 valLoss=0.33226 auc=0.93378 valAuc=0.87590 seconds=1.30
+train stage=twoTower epoch=4 loss=0.18775 valLoss=0.31591 auc=0.96961 valAuc=0.89059 seconds=1.22
+train stage=twoTower epoch=5 loss=0.15034 valLoss=0.30989 auc=0.98335 valAuc=0.89711 seconds=1.24
+train stage=twoTower epoch=6 loss=0.12757 valLoss=0.30939 auc=0.98953 valAuc=0.89969 seconds=1.29
+train stage=twoTower epoch=7 loss=0.11101 valLoss=0.31079 auc=0.99298 valAuc=0.90198 seconds=1.26
+train stage=twoTower epoch=8 loss=0.09804 valLoss=0.31200 auc=0.99513 valAuc=0.90348 seconds=1.21
+training finished: epochsTotal=8 bestEpochLastStage=6 trainingSeconds=11.40
+evaluation sampled: hitRate1Sampled=0.04450 ndcg1Sampled=0.04450 hitRate5Sampled=0.14250 ndcg5Sampled=0.09487 hitRate10Sampled=0.21250 ndcg10Sampled=0.11736 hitRate20Sampled=0.31250 ndcg20Sampled=0.14256 hitRate50Sampled=0.45950 ndcg50Sampled=0.17158 hitRate100Sampled=0.58400 ndcg100Sampled=0.19174 mrrSampled=0.10322
+evaluation full: hitRate1Full=0.00600 ndcg1Full=0.00600 hitRate5Full=0.02800 ndcg5Full=0.01708 hitRate10Full=0.05300 ndcg10Full=0.02501 hitRate20Full=0.08900 ndcg20Full=0.03399 hitRate50Full=0.14800 ndcg50Full=0.04576 hitRate100Full=0.22250 ndcg100Full=0.05778 mrrFull=0.02361
+evaluationSeconds=0.29 nParams=1093890 timestampUtc=2026-11-25T14:48:00.923818+00:00

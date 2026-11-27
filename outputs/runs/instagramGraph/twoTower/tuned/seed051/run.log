@@ -1,0 +1,19 @@
+run instagramGraph/twoTower/tuned/seed051
+dataset=instagramGraph model=twoTower variant=tuned seed=51 kind=final
+hyperparameters: {"dim": 128, "lr": 0.001, "hidden": 256, "tempInit": 10.0}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 126886, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6816, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.022}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.46293 valLoss=0.42164 auc=0.71273 valAuc=0.77158 seconds=2.45
+train stage=twoTower epoch=2 loss=0.35396 valLoss=0.37489 auc=0.85631 valAuc=0.82728 seconds=1.44
+train stage=twoTower epoch=3 loss=0.21286 valLoss=0.32695 auc=0.96362 valAuc=0.87247 seconds=1.43
+train stage=twoTower epoch=4 loss=0.15058 valLoss=0.30448 auc=0.98904 valAuc=0.89027 seconds=1.41
+train stage=twoTower epoch=5 loss=0.12353 valLoss=0.29168 auc=0.99514 valAuc=0.89956 seconds=1.43
+train stage=twoTower epoch=6 loss=0.10815 valLoss=0.28319 auc=0.99724 valAuc=0.90559 seconds=1.45
+train stage=twoTower epoch=7 loss=0.09787 valLoss=0.27761 auc=0.99820 valAuc=0.91001 seconds=1.37
+train stage=twoTower epoch=8 loss=0.09034 valLoss=0.27337 auc=0.99872 valAuc=0.91224 seconds=1.33
+train stage=twoTower epoch=9 loss=0.08460 valLoss=0.28037 auc=0.99903 valAuc=0.91259 seconds=1.33
+train stage=twoTower epoch=10 loss=0.08065 valLoss=0.27369 auc=0.99918 valAuc=0.91498 seconds=1.28
+training finished: epochsTotal=10 bestEpochLastStage=8 trainingSeconds=15.03
+evaluation sampled: hitRate1Sampled=0.05500 ndcg1Sampled=0.05500 hitRate5Sampled=0.17200 ndcg5Sampled=0.11373 hitRate10Sampled=0.26650 ndcg10Sampled=0.14421 hitRate20Sampled=0.37400 ndcg20Sampled=0.17135 hitRate50Sampled=0.51950 ndcg50Sampled=0.20014 hitRate100Sampled=0.62550 ndcg100Sampled=0.21738 mrrSampled=0.12223
+evaluation full: hitRate1Full=0.00700 ndcg1Full=0.00700 hitRate5Full=0.03450 ndcg5Full=0.02056 hitRate10Full=0.05800 ndcg10Full=0.02809 hitRate20Full=0.09900 ndcg20Full=0.03835 hitRate50Full=0.19350 ndcg50Full=0.05707 hitRate100Full=0.27850 ndcg100Full=0.07090 mrrFull=0.02760
+evaluationSeconds=0.22 nParams=2253442 timestampUtc=2026-11-26T13:29:21.303899+00:00

@@ -1,0 +1,17 @@
+run tuning/netflixDpimf/twoTower/trial06/seed9002
+dataset=netflixDpimf model=twoTower variant=tuning seed=9002 kind=tuning
+hyperparameters: {"dim": 32, "lr": 0.001, "hidden": 256, "tempInit": 5.0}
+data: {"users": 20000, "items": 9401, "interactions": 1431603, "trainPositives": 1391603, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.007614099563876184, "meanPerUser": 71.58015, "coldTargetFraction": 0.001}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.26983 valLoss=0.24441 auc=0.92363 valAuc=0.93922 seconds=14.83
+train stage=twoTower epoch=2 loss=0.22280 valLoss=0.21388 auc=0.95027 valAuc=0.95452 seconds=13.51
+train stage=twoTower epoch=3 loss=0.20110 valLoss=0.20443 auc=0.96015 valAuc=0.95860 seconds=13.13
+train stage=twoTower epoch=4 loss=0.18733 valLoss=0.19869 auc=0.96567 valAuc=0.96095 seconds=12.82
+train stage=twoTower epoch=5 loss=0.17612 valLoss=0.19606 auc=0.96983 valAuc=0.96208 seconds=12.61
+train stage=twoTower epoch=6 loss=0.16819 valLoss=0.19580 auc=0.97257 valAuc=0.96235 seconds=12.53
+train stage=twoTower epoch=7 loss=0.16222 valLoss=0.19633 auc=0.97453 valAuc=0.96237 seconds=12.55
+train stage=twoTower epoch=8 loss=0.15733 valLoss=0.19738 auc=0.97607 valAuc=0.96218 seconds=12.86
+training finished: epochsTotal=8 bestEpochLastStage=6 trainingSeconds=104.93
+evaluation sampled: hitRate1Sampled=0.06400 ndcg1Sampled=0.06400 hitRate5Sampled=0.22850 ndcg5Sampled=0.14768 hitRate10Sampled=0.34900 ndcg10Sampled=0.18642 hitRate20Sampled=0.50400 ndcg20Sampled=0.22565 hitRate50Sampled=0.72400 ndcg50Sampled=0.26931 hitRate100Sampled=0.85900 ndcg100Sampled=0.29137 mrrSampled=0.15762
+evaluation full: hitRate1Full=0.01150 ndcg1Full=0.01150 hitRate5Full=0.04200 ndcg5Full=0.02632 hitRate10Full=0.07250 ndcg10Full=0.03593 hitRate20Full=0.13350 ndcg20Full=0.05118 hitRate50Full=0.24500 ndcg50Full=0.07326 hitRate100Full=0.37150 ndcg100Full=0.09361 mrrFull=0.03648
+evaluationSeconds=0.28 nParams=990626 timestampUtc=2026-11-25T13:56:00.166390+00:00

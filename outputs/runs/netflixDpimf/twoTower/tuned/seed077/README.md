@@ -1,0 +1,93 @@
+# Run `netflixDpimf/twoTower/tuned/seed077`
+
+**Film ratings (DPIMF) · Two-tower (Instagram-style) · tuned settings · seed 77**
+
+## Flowchart of this run and its results
+
+![Flowchart of this run](flowchart.png)
+
+## 1 · Result at a glance
+
+On the **full catalogue** this run puts the true item in the top 10 for **7.5%** of test users (popularity baseline: 6.1%). Against **sampled candidates** the figure is **33.4%** (popularity: 21.8%). The two protocols answer different questions and must not be compared with each other.
+
+| Metric | Sampled (this run) | Full catalogue (this run) | Popularity (sampled / full) | Random expected (sampled / full) |
+|---|---|---|---|---|
+| HitRate@1 | 0.073 | 0.012 | 0.052 / 0.015 | 0.001 / 0.000 |
+| HitRate@10 | 0.334 | 0.075 | 0.217 / 0.061 | 0.010 / 0.001 |
+| HitRate@100 | 0.839 | 0.352 | 0.670 / 0.229 | 0.100 / 0.011 |
+| NDCG@10 | 0.183 | 0.038 | 0.123 / 0.035 | 0.005 / 0.000 |
+| MRR | 0.157 | 0.037 | 0.111 / 0.034 | 0.007 / 0.001 |
+
+## 2 · What was run
+
+- **Data:** 20,000 users, 9,401 items, 1,431,603 interactions; 1,411,603 training positives; 2,000 test users; 0.1% of test items are unseen in training.
+- **Seed:** `77` (fixes weight initialisation, negative sampling and data order; the split and the test users are fixed separately).
+- **Hyperparameters:** dim = 128, lr = 0.001, hidden = 256, tempInit = 10.0
+- **Training:** up to 15 epochs, batch 4,096, 4 negatives per positive, early stopping patience 2; ran 5 epochs in 70.5 s; 3,862,274 parameters.
+- **Evaluation time:** 0.20 s for 2,000 users under both protocols.
+
+## 3 · Figures of this run
+
+### Training and validation loss
+
+![Training and validation loss](figures/lossCurves.png)
+
+*How to read it:* Both curves should fall at first. When the validation curve turns upward the model has started to over-fit; the dotted line marks the best epoch, whose weights are kept.
+
+### Training and validation AUC
+
+![Training and validation AUC](figures/aucCurves.png)
+
+*How to read it:* AUC measures how well the model separates real interactions from sampled negatives (0.5 = coin flip, 1 = perfect). A growing gap between the two curves means over-fitting.
+
+### Seconds per epoch
+
+![Seconds per epoch](figures/epochTime.png)
+
+*How to read it:* Shows where the training time went. The first epoch of every network is slower because TensorFlow compiles the model.
+
+### HitRate@K under both protocols
+
+![HitRate@K under both protocols](figures/hitRateAtK.png)
+
+*How to read it:* Share of test users whose true item is inside the top K of the list. The dashed line is what recommending popular items achieves; the dotted line is pure luck.
+
+### NDCG@K under both protocols
+
+![NDCG@K under both protocols](figures/ndcgAtK.png)
+
+*How to read it:* Like HitRate@K but a higher place in the list earns more credit.
+
+### Where the true item lands
+
+![Where the true item lands](figures/rankCdf.png)
+
+*How to read it:* For each place on the horizontal axis, the share of users whose true item is at or above it. Further left and higher is better; the dotted line is random ranking.
+
+### Histogram of the true item's place
+
+![Histogram of the true item's place](figures/rankHistogram.png)
+
+*How to read it:* The same information as a histogram. A pile-up at the right means the true item is usually ranked very low.
+
+### Metrics against the baselines
+
+![Metrics against the baselines](figures/metricsVsBaselines.png)
+
+*How to read it:* HitRate@10, NDCG@10 and MRR of this run next to popularity and random ranking, for both protocols.
+
+## 4 · Files in this folder
+
+| File | Content |
+|---|---|
+| `flowchart.png` | The flowchart above |
+| `metrics.json` | Every number of this run (both protocols, all cut-offs, cost) |
+| `config.json` | Hyperparameters, training and evaluation settings, software versions |
+| `epochs.csv` | Loss, AUC and seconds of every epoch |
+| `ranks.npz` | The place of the true item for every test user (arrays `sampled`, `full`, and two-stage extras) |
+| `run.log` | Plain-text log of the run |
+| `figures/` | The figures shown above |
+
+## 5 · Reproduce this run
+
+Same seed, same settings, same data: run `executeRun("netflixDpimf", "twoTower", <hyperparameters from config.json>, 77)` in the notebook. With `deterministicOps = True` and the same software and GPU type the numbers repeat exactly; otherwise they agree to within GPU rounding.

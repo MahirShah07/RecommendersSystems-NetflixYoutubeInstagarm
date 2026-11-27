@@ -1,0 +1,29 @@
+dataset,protocol,part,mean,sd
+netflixDpimf,sampled,Stage 1 alone,0.33391000000000004,0.008398346398084695
+instagramInstaPer,sampled,Stage 1 alone,0.014193548387096773,0.009529663817754792
+instagramGraph,sampled,Stage 1 alone,0.20351,0.009991405397549525
+youtubeMicroLens,sampled,Stage 1 alone,0.040365000000000005,0.003602647034690695
+netflixDpimf,sampled,Shortlist recall,0.81702,0.005638038200249679
+instagramInstaPer,sampled,Shortlist recall,0.3682258064516128,0.042040935665165716
+instagramGraph,sampled,Shortlist recall,0.57835,0.012715515854040035
+youtubeMicroLens,sampled,Shortlist recall,0.21570499999999998,0.007145704014202233
+netflixDpimf,sampled,Stage 2 alone,0.31814,0.005634973761512058
+instagramInstaPer,sampled,Stage 2 alone,0.008951612903225804,0.009375027372190847
+instagramGraph,sampled,Stage 2 alone,0.12079000000000001,0.010333132940383396
+youtubeMicroLens,sampled,Stage 2 alone,0.037849999999999995,0.0031135902820449007
+netflixDpimf,sampled,Full pipeline,0.31962,0.00567962866904007
+instagramInstaPer,sampled,Full pipeline,0.009193548387096772,0.009099445219318757
+instagramGraph,sampled,Full pipeline,0.177335,0.010741699873000369
+youtubeMicroLens,sampled,Full pipeline,0.040329999999999984,0.0030311680583530497
+netflixDpimf,full,Stage 1 alone,0.06705000000000001,0.005007317877190574
+instagramInstaPer,full,Stage 1 alone,0.013951612903225804,0.00951137832827454
+instagramGraph,full,Stage 1 alone,0.04098999999999999,0.004417012565071555
+youtubeMicroLens,full,Stage 1 alone,0.003954999999999999,0.0013163597647691267
+netflixDpimf,full,Shortlist recall,0.3522650000000001,0.008157680584899879
+instagramInstaPer,full,Shortlist recall,0.36225806451612896,0.041386739822720946
+instagramGraph,full,Shortlist recall,0.21843,0.01089551385764904
+youtubeMicroLens,full,Shortlist recall,0.026420000000000003,0.0030696625682358446
+netflixDpimf,full,Full pipeline,0.07844499999999999,0.004284040738660764
+instagramInstaPer,full,Full pipeline,0.00911290322580645,0.009073055814644765
+instagramGraph,full,Full pipeline,0.048705,0.0038834633870796155
+youtubeMicroLens,full,Full pipeline,0.005055,0.0013331344548647278

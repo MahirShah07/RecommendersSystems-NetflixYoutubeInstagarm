@@ -1,0 +1,23 @@
+run instagramGraph/twoTower/default/seed005
+dataset=instagramGraph model=twoTower variant=default seed=5 kind=final
+hyperparameters: {"dim": 64, "lr": 0.001, "hidden": 128, "tempInit": 10.0}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 126886, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6816, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.022}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=twoTower epoch=1 loss=0.47018 valLoss=0.43104 auc=0.69789 valAuc=0.76133 seconds=3.08
+train stage=twoTower epoch=2 loss=0.38299 valLoss=0.41825 auc=0.82556 valAuc=0.78290 seconds=1.51
+train stage=twoTower epoch=3 loss=0.28168 valLoss=0.36796 auc=0.92040 valAuc=0.84188 seconds=1.39
+train stage=twoTower epoch=4 loss=0.20146 valLoss=0.33436 auc=0.96880 valAuc=0.87198 seconds=1.38
+train stage=twoTower epoch=5 loss=0.16068 valLoss=0.31682 auc=0.98489 valAuc=0.88615 seconds=1.46
+train stage=twoTower epoch=6 loss=0.13776 valLoss=0.30685 auc=0.99129 valAuc=0.89378 seconds=1.39
+train stage=twoTower epoch=7 loss=0.12274 valLoss=0.30027 auc=0.99435 valAuc=0.89863 seconds=1.35
+train stage=twoTower epoch=8 loss=0.11171 valLoss=0.29528 auc=0.99607 valAuc=0.90188 seconds=1.38
+train stage=twoTower epoch=9 loss=0.10313 valLoss=0.29164 auc=0.99711 valAuc=0.90438 seconds=1.35
+train stage=twoTower epoch=10 loss=0.09619 valLoss=0.28923 auc=0.99779 valAuc=0.90608 seconds=1.36
+train stage=twoTower epoch=11 loss=0.09049 valLoss=0.28767 auc=0.99825 valAuc=0.90718 seconds=1.30
+train stage=twoTower epoch=12 loss=0.08581 valLoss=0.28600 auc=0.99856 valAuc=0.90834 seconds=1.31
+train stage=twoTower epoch=13 loss=0.08208 valLoss=0.28912 auc=0.99878 valAuc=0.91017 seconds=1.36
+train stage=twoTower epoch=14 loss=0.07969 valLoss=0.29260 auc=0.99886 valAuc=0.91113 seconds=1.33
+training finished: epochsTotal=14 bestEpochLastStage=12 trainingSeconds=21.09
+evaluation sampled: hitRate1Sampled=0.04150 ndcg1Sampled=0.04150 hitRate5Sampled=0.15050 ndcg5Sampled=0.09664 hitRate10Sampled=0.23800 ndcg10Sampled=0.12476 hitRate20Sampled=0.35100 ndcg20Sampled=0.15321 hitRate50Sampled=0.48900 ndcg50Sampled=0.18049 hitRate100Sampled=0.61500 ndcg100Sampled=0.20099 mrrSampled=0.10588
+evaluation full: hitRate1Full=0.00950 ndcg1Full=0.00950 hitRate5Full=0.02700 ndcg5Full=0.01874 hitRate10Full=0.04950 ndcg10Full=0.02580 hitRate20Full=0.08700 ndcg20Full=0.03527 hitRate50Full=0.16200 ndcg50Full=0.05008 hitRate100Full=0.25600 ndcg100Full=0.06534 mrrFull=0.02665
+evaluationSeconds=0.26 nParams=1110402 timestampUtc=2026-11-25T16:35:54.402874+00:00

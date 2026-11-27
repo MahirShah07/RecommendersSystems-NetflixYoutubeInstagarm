@@ -1,0 +1,33 @@
+run instagramGraph/twoStage/tuned/seed040
+dataset=instagramGraph model=twoStage variant=tuned seed=40 kind=final
+hyperparameters: {"dim": 32, "cgLr": 0.01, "cgHidden": 128, "cgNorm": true, "rkLr": 0.001, "rkHidden": [256, 128, 64], "shortlist": 100}
+data: {"users": 7625, "items": 9207, "interactions": 141327, "trainPositives": 126886, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 6816, "density": 0.002013108344150121, "meanPerUser": 18.534688524590162, "coldTargetFraction": 0.022}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=candidateGeneration epoch=1 loss=0.60241 valLoss=0.52139 auc=0.49957 valAuc=0.49999 seconds=1.91
+train stage=candidateGeneration epoch=2 loss=0.50472 valLoss=0.50739 auc=0.49978 valAuc=0.50019 seconds=1.12
+train stage=candidateGeneration epoch=3 loss=0.49854 valLoss=0.50240 auc=0.51130 valAuc=0.52734 seconds=1.14
+train stage=candidateGeneration epoch=4 loss=0.48583 valLoss=0.48552 auc=0.56920 valAuc=0.59681 seconds=1.12
+train stage=candidateGeneration epoch=5 loss=0.45875 valLoss=0.45531 auc=0.66171 valAuc=0.69426 seconds=1.13
+train stage=candidateGeneration epoch=6 loss=0.40903 valLoss=0.41130 auc=0.75840 valAuc=0.77488 seconds=1.15
+train stage=candidateGeneration epoch=7 loss=0.34915 valLoss=0.37877 auc=0.83420 valAuc=0.81903 seconds=1.11
+train stage=candidateGeneration epoch=8 loss=0.29471 valLoss=0.35259 auc=0.88444 valAuc=0.84770 seconds=1.09
+train stage=candidateGeneration epoch=9 loss=0.24844 valLoss=0.33389 auc=0.91878 valAuc=0.86723 seconds=1.13
+train stage=candidateGeneration epoch=10 loss=0.21390 valLoss=0.32320 auc=0.93933 valAuc=0.87809 seconds=1.08
+train stage=candidateGeneration epoch=11 loss=0.18833 valLoss=0.31747 auc=0.95296 valAuc=0.88612 seconds=1.09
+train stage=candidateGeneration epoch=12 loss=0.16727 valLoss=0.31490 auc=0.96390 valAuc=0.89150 seconds=1.07
+train stage=candidateGeneration epoch=13 loss=0.14858 valLoss=0.31412 auc=0.97258 valAuc=0.89573 seconds=1.10
+train stage=candidateGeneration epoch=14 loss=0.13251 valLoss=0.31349 auc=0.97886 valAuc=0.89869 seconds=1.06
+train stage=candidateGeneration epoch=15 loss=0.11923 valLoss=0.31325 auc=0.98327 valAuc=0.90175 seconds=1.10
+train stage=deepRanking epoch=1 loss=0.46789 valLoss=0.42954 auc=0.68729 valAuc=0.77318 seconds=1.93
+train stage=deepRanking epoch=2 loss=0.40762 valLoss=0.41745 auc=0.79283 valAuc=0.78829 seconds=1.09
+train stage=deepRanking epoch=3 loss=0.36715 valLoss=0.39629 auc=0.84158 valAuc=0.82135 seconds=1.12
+train stage=deepRanking epoch=4 loss=0.32106 valLoss=0.37521 auc=0.88664 valAuc=0.84947 seconds=1.09
+train stage=deepRanking epoch=5 loss=0.28551 valLoss=0.36310 auc=0.91380 valAuc=0.86584 seconds=1.12
+train stage=deepRanking epoch=6 loss=0.25829 valLoss=0.35827 auc=0.93095 valAuc=0.87748 seconds=1.09
+train stage=deepRanking epoch=7 loss=0.23279 valLoss=0.36233 auc=0.94443 valAuc=0.88303 seconds=1.14
+train stage=deepRanking epoch=8 loss=0.20743 valLoss=0.37445 auc=0.95580 valAuc=0.88345 seconds=1.13
+training finished: epochsTotal=23 bestEpochLastStage=6 trainingSeconds=27.28
+evaluation sampled: hitRate1Sampled=0.02150 ndcg1Sampled=0.02150 hitRate5Sampled=0.10800 ndcg5Sampled=0.06427 hitRate10Sampled=0.18450 ndcg10Sampled=0.08876 hitRate20Sampled=0.30100 ndcg20Sampled=0.11806 hitRate50Sampled=0.49950 ndcg50Sampled=0.15741 hitRate100Sampled=0.60450 ndcg100Sampled=0.17468 mrrSampled=0.07625
+evaluation full: hitRate1Full=0.00800 ndcg1Full=0.00800 hitRate5Full=0.03350 ndcg5Full=0.02004 hitRate10Full=0.05400 ndcg10Full=0.02655 hitRate20Full=0.10100 ndcg20Full=0.03828 hitRate50Full=0.18100 ndcg50Full=0.05399 hitRate100Full=0.23500 ndcg100Full=0.06291 mrrFull=0.02483
+two-stage parts: candidateRecallSampled=0.60450 candidateRecallFull=0.23500 stage1OnlyHitRate10Sampled=0.21900 stage1OnlyHitRate10Full=0.04400 stage1OnlyNdcg10Sampled=0.11269 stage1OnlyNdcg10Full=0.01933 rankerOnlyHitRate10Sampled=0.11300 rankerOnlyNdcg10Sampled=0.05595
+evaluationSeconds=1.12 nParams=1151747 timestampUtc=2026-11-26T11:29:09.108764+00:00

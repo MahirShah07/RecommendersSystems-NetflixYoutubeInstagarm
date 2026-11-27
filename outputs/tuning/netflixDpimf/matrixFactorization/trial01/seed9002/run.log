@@ -1,0 +1,15 @@
+run tuning/netflixDpimf/matrixFactorization/trial01/seed9002
+dataset=netflixDpimf model=matrixFactorization variant=tuning seed=9002 kind=tuning
+hyperparameters: {"dim": 32, "lr": 0.003, "l2": 0.0}
+data: {"users": 20000, "items": 9401, "interactions": 1431603, "trainPositives": 1391603, "evalUsers": 2000, "sampledCandidates": 1000, "reverseLinksRemoved": 0, "density": 0.007614099563876184, "meanPerUser": 71.58015, "coldTargetFraction": 0.001}
+software: {"python": "3.12.16", "tensorflow": "2.21.0", "numpy": "2.5.5", "pandas": "3.1.1"}
+train stage=matrixFactorization epoch=1 loss=0.31445 valLoss=0.22900 auc=0.90013 valAuc=0.94708 seconds=10.17
+train stage=matrixFactorization epoch=2 loss=0.20874 valLoss=0.20326 auc=0.95661 valAuc=0.95898 seconds=8.21
+train stage=matrixFactorization epoch=3 loss=0.18241 valLoss=0.19243 auc=0.96747 valAuc=0.96339 seconds=8.34
+train stage=matrixFactorization epoch=4 loss=0.16443 valLoss=0.18888 auc=0.97390 valAuc=0.96489 seconds=8.18
+train stage=matrixFactorization epoch=5 loss=0.15026 valLoss=0.18964 auc=0.97843 valAuc=0.96498 seconds=8.25
+train stage=matrixFactorization epoch=6 loss=0.13936 valLoss=0.19316 auc=0.98157 valAuc=0.96431 seconds=8.26
+training finished: epochsTotal=6 bestEpochLastStage=4 trainingSeconds=51.54
+evaluation sampled: hitRate1Sampled=0.06400 ndcg1Sampled=0.06400 hitRate5Sampled=0.22350 ndcg5Sampled=0.14415 hitRate10Sampled=0.36000 ndcg10Sampled=0.18785 hitRate20Sampled=0.52950 ndcg20Sampled=0.23052 hitRate50Sampled=0.74400 ndcg50Sampled=0.27306 hitRate100Sampled=0.86800 ndcg100Sampled=0.29333 mrrSampled=0.15694
+evaluation full: hitRate1Full=0.01000 ndcg1Full=0.01000 hitRate5Full=0.03800 ndcg5Full=0.02376 hitRate10Full=0.07450 ndcg10Full=0.03552 hitRate20Full=0.13050 ndcg20Full=0.04954 hitRate50Full=0.25000 ndcg50Full=0.07285 hitRate100Full=0.37600 ndcg100Full=0.09321 mrrFull=0.03522
+evaluationSeconds=0.16 nParams=970233 timestampUtc=2026-11-25T13:13:59.329623+00:00

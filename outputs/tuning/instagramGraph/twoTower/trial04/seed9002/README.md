@@ -1,0 +1,43 @@
+# Run `tuning/instagramGraph/twoTower/trial04/seed9002`
+
+**Instagram accounts (Insta-Graph) · Two-tower (Instagram-style) · tuning settings · seed 9002**
+
+## Flowchart of this run and its results
+
+![Flowchart of this run](flowchart.png)
+
+## 1 · Result at a glance
+
+On the **full catalogue** this run puts the true item in the top 10 for **2.8%** of test users (popularity baseline: 0.9%). Against **sampled candidates** the figure is **12.8%** (popularity: 4.0%). The two protocols answer different questions and must not be compared with each other.
+
+| Metric | Sampled (this run) | Full catalogue (this run) | Popularity (sampled / full) | Random expected (sampled / full) |
+|---|---|---|---|---|
+| HitRate@1 | 0.025 | 0.004 | 0.007 / 0.002 | 0.001 / 0.000 |
+| HitRate@10 | 0.129 | 0.028 | 0.041 / 0.009 | 0.010 / 0.001 |
+| HitRate@100 | 0.464 | 0.136 | 0.255 / 0.046 | 0.100 / 0.011 |
+| NDCG@10 | 0.066 | 0.013 | 0.021 / 0.005 | 0.005 / 0.000 |
+| MRR | 0.061 | 0.013 | 0.024 / 0.005 | 0.007 / 0.001 |
+
+## 2 · What was run
+
+- **Data:** 7,625 users, 9,207 items, 141,327 interactions; 119,706 training positives; 2,000 test users; 3.0% of test items are unseen in training.
+- **Seed:** `9002` (fixes weight initialisation, negative sampling and data order; the split and the test users are fixed separately).
+- **Hyperparameters:** dim = 64, lr = 0.003, hidden = 64, tempInit = 20.0
+- **Training:** up to 15 epochs, batch 4,096, 4 negatives per positive, early stopping patience 2; ran 5 epochs in 7.6 s; 1,093,890 parameters.
+- **Evaluation time:** 0.31 s for 2,000 users under both protocols.
+
+## 4 · Files in this folder
+
+| File | Content |
+|---|---|
+| `flowchart.png` | The flowchart above |
+| `metrics.json` | Every number of this run (both protocols, all cut-offs, cost) |
+| `config.json` | Hyperparameters, training and evaluation settings, software versions |
+| `epochs.csv` | Loss, AUC and seconds of every epoch |
+| `ranks.npz` | The place of the true item for every test user (arrays `sampled`, `full`, and two-stage extras) |
+| `run.log` | Plain-text log of the run |
+| `figures/` | The figures shown above |
+
+## 5 · Reproduce this run
+
+Same seed, same settings, same data: run `executeRun("instagramGraph", "twoTower", <hyperparameters from config.json>, 9002)` in the notebook. With `deterministicOps = True` and the same software and GPU type the numbers repeat exactly; otherwise they agree to within GPU rounding.
