@@ -222,23 +222,17 @@ If you use this benchmark suite, baseline implementations, or aggregated experim
 
 ### Bibliographic Citations
 
-1. **Benchmark Suite & Empirical Study:**
-   - Mahir Shah. *"Multi-Seed Empirical Benchmark of Industrial Recommender Systems: Matrix Factorization, Two-Tower, and Two-Stage Architectures."* GitHub Repository (2026). [https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm](https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm).
+1. **Benchmark Suite & Empirical Study:** Mahir Shah. *"Multi-Seed Empirical Benchmark of Industrial Recommender Systems: Matrix Factorization, Two-Tower, and Two-Stage Architectures."* GitHub Repository (2026). [https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm](https://github.com/MahirShah07/RecommendersSystems-NetflixYoutubeInstagarm).
 
-2. **DPIMF Dataset (IEEE DataPort):**
-   - Xun Ran. *"DPIMF Dataset."* IEEE DataPort (2025). DOI: [10.21227/k00v-rv49](https://doi.org/10.21227/k00v-rv49).
+2. **DPIMF Dataset (IEEE DataPort):** Xun Ran. *"DPIMF Dataset."* IEEE DataPort (2025). DOI: [10.21227/k00v-rv49](https://doi.org/10.21227/k00v-rv49).
 
-3. **MovieLens 10M Benchmark (Dataset Origin):**
-   - F. Maxwell Harper and Joseph A. Konstan. *"The MovieLens Datasets: History and Context."* *ACM Transactions on Interactive Intelligent Systems (TiiS)* 5, no. 4 (2015): 1–19. DOI: [10.1145/2827872](https://doi.org/10.1145/2827872).
+3. **MovieLens 10M Benchmark (Dataset Origin):** F. Maxwell Harper and Joseph A. Konstan. *"The MovieLens Datasets: History and Context."* *ACM Transactions on Interactive Intelligent Systems (TiiS)* 5, no. 4 (2015): 1–19. DOI: [10.1145/2827872](https://doi.org/10.1145/2827872).
 
-4. **InstaPer Dataset (IEEE DataPort):**
-   - Jaideep Singh. *"InstaPer Dataset: Instagram Personality Prediction Using Hashtags."* IEEE DataPort (2025). DOI: [10.21227/78mj-mc84](https://doi.org/10.21227/78mj-mc84).
+4. **InstaPer Dataset (IEEE DataPort):** Jaideep Singh. *"InstaPer Dataset: Instagram Personality Prediction Using Hashtags."* IEEE DataPort (2025). DOI: [10.21227/78mj-mc84](https://doi.org/10.21227/78mj-mc84).
 
-5. **MicroLens Multimodal Video Dataset (IEEE DataPort):**
-   - Haofeng Dong. *"Data for DiMMRec: MicroLens Multimodal Sequential Recommendation."* IEEE DataPort (2026). DOI: [10.21227/rytx-vy31](https://doi.org/10.21227/rytx-vy31).
+5. **MicroLens Multimodal Video Dataset (IEEE DataPort):** Haofeng Dong. *"Data for DiMMRec: MicroLens Multimodal Sequential Recommendation."* IEEE DataPort (2026). DOI: [10.21227/rytx-vy31](https://doi.org/10.21227/rytx-vy31).
 
-6. **Instagram Network Graph (IEEE DataPort):**
-   - Feihu Che. *"Instagram Account-Connection Graph Dataset."* IEEE DataPort (2024). DOI: [10.21227/ttpk-ra24](https://doi.org/10.21227/ttpk-ra24).
+6. **Instagram Network Graph (IEEE DataPort):** Feihu Che. *"Instagram Account-Connection Graph Dataset."* IEEE DataPort (2024). DOI: [10.21227/ttpk-ra24](https://doi.org/10.21227/ttpk-ra24).
 
 <details>
 <summary><b>Click to expand copyable BibTeX entries</b></summary>
