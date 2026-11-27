@@ -131,6 +131,14 @@ Comparing model rankings under sampled 1,000-candidate pools vs. full-catalogue 
 Pairwise seed differences and 95% bootstrap confidence intervals with Holm-Bonferroni corrected significance tests:
 ![Pairwise Seed Differences](outputs/combined/figures/figPairwiseSeedDifferences.png)
 
+#### 4. HitRate@10 Performance Distributions
+Violin plots visualizing performance distributions across all 100 seeds alongside popularity and random baselines:
+![HitRate@10 Distributions](outputs/combined/figures/figDistributionHr10.png)
+
+#### 5. Anatomy of the Two-Stage Pipeline
+Internal breakdown of Candidate Generation recall, Shortlist retention, and Deep Ranker scoring under both protocols:
+![Two-Stage Pipeline Anatomy](outputs/combined/figures/figTwoStageAnatomyBothProtocols.png)
+
 ---
 
 ## 🛠 Repository Structure
